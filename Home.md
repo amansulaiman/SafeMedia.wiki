@@ -4,5 +4,5 @@
 * Clone the repo
 * Run `export ASPNETCORE_ENVIROMENT=Development`
 * Run `dotnet run`
-### 2. Preeequisites
+### 2. Pre-requisites
 * node -v8.9.4
